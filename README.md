@@ -2,12 +2,6 @@
 
 I'm an Engine Programmer studying a BSc in Computer Science in Real Time Interactive Simulation at DigiPen Singapore (SIT). I build games and engine systems in C++, and I also build cross-platform mobile apps in Flutter. I came to this from a Diploma in Infocomm and Media Engineering at Nanyang Polytechnic.
 
-## Highlights
-
-- At DigiPen, I built a custom Entity Component System in C++ with 15 systems and 60+ components, working in a team of 5 programmers. On a Google Pixel 9a it holds 60 FPS with 400+ AI-driven entities, with the update loop taking 0.28 ms.
-- I review about 90% of our team's pull requests across weekly sprints and 2 milestones, so the whole codebase stays on one architecture.
-- The engine is data-driven: every system and component is serialised and configurable through JSON, and scene layouts load from Firebase without rebuilding the app.
-
 ## Start here
 
 **C++** (playable builds only, source code not published)
